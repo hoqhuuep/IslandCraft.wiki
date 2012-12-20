@@ -1,0 +1,30 @@
+Geometry (http://en.wikipedia.org/wiki/Geometry) (Ancient Greek: γεωμετρία; geo- "earth", -metron "measurement") is a branch of mathematics concerned with questions of shape, size, relative position of figures, and the properties of space.
+
+## Island
+
+### Shape
+Islands will be generated with random shapes using a series of Random walks (http://en.wikipedia.org/wiki/Random_walk). They will be limited to a square area.
+
+### Size
+The size of an island is the side-length of the square. The margin is the number of blocks between one island and the next.
+
+`island-size: <blocks>`
+
+`island-margin: <blocks>`
+
+## World
+
+### Size and Shape
+The world could either have an infinitely repeating set of islands, or a fixed number followed by endless ocean. If a fixed number is used, the edge of the world could be controlled by WorldBorder (http://dev.bukkit.org/server-mods/worldborder/). A fixed world could either be square or circular. If the world is infinite, the size is still important to determine how often the islands repeat. The size of a world is either the diameter of the circle or the side-length of the square.
+
+The size and shape of the world should be configurable:
+
+`world-shape: {infinite, square, circle}`
+
+`world-size: <blocks>`
+
+### Scale
+As the world will be generated with Terrain Control (http://dev.bukkit.org/server-mods/terrain-control/) the scale of the world must be 1 pixel per 4x4 blocks.
+
+### Sample World
+![Sample World](http://img600.imageshack.us/img600/6851/testyh.png)
