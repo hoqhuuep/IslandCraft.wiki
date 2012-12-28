@@ -1,4 +1,4 @@
-Welcome to the CraftIslands-Generator wiki!
+Welcome to the CraftIslands wiki!
 
 ## Islands
 * [Geometry](https://github.com/hoqhuuep/CraftIslands/wiki/Geometry)
