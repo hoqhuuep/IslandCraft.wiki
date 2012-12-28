@@ -1,15 +1,18 @@
 ## Purchasing an Iisland
-The player must be standing on a purchasable island to purchase it.
-* `/purchase`
+The player must be standing on a purchasable island to purchase it:
+
+    /purchase
 
 Attempting to purchase the ocean will display a helpful message:
-* `[WARNING] You cannot purchase the ocean`
+
+    [WARNING] You cannot purchase the ocean
 
 Attempting to purchase a non-purchasable island will also display a helpful message:
-* `[WARNING] You cannot purchase an island you already own`
-* `[WARNING] You cannot purchase an island owned by another player`
-* `[WARNING] You cannot purchase a reserved island`
-* `[WARNING] You cannot purchase a public island`
+
+    [WARNING] You cannot purchase an island you already own
+    [WARNING] You cannot purchase an island owned by another player
+    [WARNING] You cannot purchase a reserved island
+    [WARNING] You cannot purchase a public island
 
 The player must be holding sufficient funds in their hand to pay for the island.
 The cost of an island increases with the number islands the player owns.
@@ -19,26 +22,33 @@ The cost of an island increases with the number islands the player owns.
 * If the player owns 'N' other islands it will cost 'N + 1' diamonds
 
 If the player is not holding sufficient funds in their hand they will receive a helpful message:
-* `[WARNING] You need <N> diamonds in your hand to purchase this island`
+
+    [WARNING] You need <N> diamonds in your hand to purchase this island
 
 ## Abandoning an Island
 The player must be standing on an island they are the owner of to abandon it.
-* `/abandon`
+
+    /abandon
 
 Gives up ownership of the island you are standing on. It will be regenerated in 7 days. Within this time it may be purchased by any player in its current state.
 
-Attempting to abandon the ocean or an island that the player does not own will display a helpful message
-* `[WARNING] You cannot abandon the ocean`
-* `[WARNING] You cannot abandon an island you do not own`
+Attempting to abandon the ocean or an island that the player does not own will display a helpful message:
+
+    [WARNING] You cannot abandon the ocean
+    [WARNING] You cannot abandon an island you do not own
 
 ## Transferring an Island
 Transferring an island can be achieved by the owner first abandoning the island, then the receiver purchasing it.
 
 ## Naming an Island
-* `/rename <name>`
+
+    /rename <name>
 
 ## Paying Taxes
-* `/tax`
+To pay tax for an island, stand on it and use the following command:
+
+    /tax
+
 * Taxes must be paid to maintain ownership of an island.
 * To pay tax for an island the player must stand on that island.
 * A player must visit each of their islands in order to pay all their taxes
@@ -52,46 +62,53 @@ The cost of the taxes increases with the number of islands a player owns.
 
 This prevents players from gaining more than a few islands.
 
-* `[WARNING] You cannot pay taxes for the ocean`
-* `[WARNING] You need <N> diamonds in your hand to pay the tax for this island`
-* `[WARNING] You cannot pay taxes for an island you do not own`
+    [WARNING] You cannot pay taxes for the ocean
+    [WARNING] You need <N> diamonds in your hand to pay the tax for this island
+    [WARNING] You cannot pay taxes for an island you do not own
 
 ## Examining an Island
+To get information about an island, stand on it and use the following command:
 
-* `/examine`
+    /examine
 
 Result for private islands:
-* `[INFO] Private Island:`
-* `[INFO]   Location: {x:<x>, z:<z>}`
-* `[INFO]   Biome: <biome>`
-* `[INFO]   Owner: <player>`
-* `[INFO]   Members: [<player>, <player>, ...]`
-* `[INFO]   Taxes Paid: <n> days`
+
+    [INFO] Private Island:
+    [INFO]   Location: {x:<x>, z:<z>}
+    [INFO]   Biome: <biome>
+    [INFO]   Owner: <player>
+    [INFO]   Members: [<player>, <player>, ...]
+    [INFO]   Taxes Paid: <n> days
 
 Result for public islands:
-* `[INFO] Public Island:`
-* `[INFO]   Location: {x:<x>, z:<z>}`
-* `[INFO]   Biome: <biome>`
-* `[INFO]   Regeneration: <n> days`
+
+    [INFO] Public Island:
+    [INFO]   Location: {x:<x>, z:<z>}
+    [INFO]   Biome: <biome>
+    [INFO]   Regeneration: <n> days
 
 Result for reserved islands:
-* `[INFO] Reserved Island:`
-* `[INFO]   Location: {x:<x>, z:<z>}`
-* `[INFO]   Biome: <biome>`
+
+    [INFO] Reserved Island:
+    [INFO]   Location: {x:<x>, z:<z>}
+    [INFO]   Biome: <biome>
 
 Result for available islands:
-* `[INFO] Available Island:`
-* `[INFO]   Location: {x:<x>, z:<z>}`
-* `[INFO]   Biome: <biome>`
-* `[INFO]   Regeneration: <n> days`
+
+    [INFO] Available Island:
+    [INFO]   Location: {x:<x>, z:<z>}
+    [INFO]   Biome: <biome>
+    [INFO]   Regeneration: <n> days
 
 Result for abandoned islands:
-* `[INFO] Abandoned Island:`
-* `[INFO]   Location: {x:<x>, z:<z>}`
-* `[INFO]   Biome: <biome>`
-* `[INFO]   Previous Owner: <player>`
-* `[INFO]   Regeneration: <n> days`
+
+    [INFO] Abandoned Island:
+    [INFO]   Location: {x:<x>, z:<z>}
+    [INFO]   Biome: <biome>
+    [INFO]   Previous Owner: <player>
+    [INFO]   Regeneration: <n> days
 
 ## Adding Members to an Island
-* `/addmember <player>`
-* `/removemember <player>`
+
+    /addmember <player>
+    /removemember <player>
