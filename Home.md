@@ -23,7 +23,7 @@ Welcome to the CraftIslands wiki!
 
 ## Scalability Issues
 * One world spawn
-* Three strongholds
-* Three end portals
+* Three strongholds - Possible fix: Crafting recipes for mossy and cracked stone brick
+* Three end portals - Possible fix: http://dev.bukkit.org/server-mods/emeraldendportal/
 * One end island
-* One enderdragon
+* One ender dragon
