@@ -17,13 +17,13 @@ Welcome to the CraftIslands wiki!
 * [Plugin: CraftIsland-PartyChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
 
 ## Useful Extras
-* [Plugin: CraftIsland-BetterCompass](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
-* [Plugin: CraftIsland-BetterClock](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
-* [Plugin: CraftIsland-SuicideCommand](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
+* [Plugin: BetterCompass](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
+* [Plugin: BetterClock](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
+* [Plugin: SuicideCommand](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
 
 ## Scalability Issues
 * One world spawn
 * Three strongholds - Possible fix: Crafting recipes for mossy and cracked stone brick
-* Three end portals - Possible fix: http://dev.bukkit.org/server-mods/emeraldendportal/
+* Three end portals - Possible fix: [EmeraldEndPortal](http://dev.bukkit.org/server-mods/emeraldendportal/)
 * One end island
 * One ender dragon
