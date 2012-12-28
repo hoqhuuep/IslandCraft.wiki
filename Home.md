@@ -20,3 +20,10 @@ Welcome to the CraftIslands-Generator wiki!
 * [Plugin: CraftIsland-BetterCompass](Compass and Clock)
 * [Plugin: CraftIsland-BetterClock](Compass and Clock)
 * [Plugin: CraftIsland-Suicide](Compass and Clock)
+
+## Scalability Issues
+* One world spawn
+* Three strongholds
+* Three end portals
+* One end island
+* One enderdragon
