@@ -10,7 +10,7 @@ Welcome to the CraftIslands wiki!
 * [Plugin: AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/AntiDisconnect)
 * [Plugin: AntiCeiling](https://github.com/hoqhuuep/CraftIslands/wiki/AntiCeiling)
 * [Plugin: AntiXRay](https://github.com/hoqhuuep/CraftIslands/wiki/AntiXRay)
-* [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/)
+* [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/) or [AntiCheat](http://dev.bukkit.org/server-mods/anticheat/)
 
 ## Chat
 * [Plugin: PrivateMessage](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
