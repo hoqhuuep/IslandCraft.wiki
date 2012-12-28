@@ -19,7 +19,7 @@ Welcome to the CraftIslands-Generator wiki!
 ## Useful Extras
 * [Plugin: CraftIsland-BetterCompass](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
 * [Plugin: CraftIsland-BetterClock](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
-* [Plugin: CraftIsland-Suicide](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
+* [Plugin: CraftIsland-SuicideCommand](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
 
 ## Scalability Issues
 * One world spawn
