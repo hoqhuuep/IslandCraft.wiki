@@ -11,9 +11,12 @@ Welcome to the CraftIslands-Generator wiki!
 * [Plugin: CraftIsland-AntiCeiling](Nether Ceiling)
 * [Plugin: CraftIsland-AntiXRay](AntiXRay)
 
-## Useful Extras
+## Chat Related
 * [Plugin: CraftIsland-PrivateMessage](Chat)
 * [Plugin: CraftIsland-LocalChat](Chat)
 * [Plugin: CraftIsland-PartyChat](Chat)
+
+## Useful Extras
 * [Plugin: CraftIsland-BetterCompass](Compass and Clock)
 * [Plugin: CraftIsland-BetterClock](Compass and Clock)
+* [Plugin: CraftIsland-Suicide](Compass and Clock)
