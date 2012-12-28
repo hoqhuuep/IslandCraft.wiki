@@ -2,13 +2,18 @@ Welcome to the CraftIslands-Generator wiki!
 
 ## Islands
 * [Geometry](Geometry)
-* [Generation](Generation)
-* [Protection](Protection)
+* [Plugin: CraftIsland-Generation](Generation)
+* [Plugin: CraftIsland-Protection](Protection)
+* [Plugin: CraftIsland-Purchasing](Purchasing)
 
-## PVP
-* [Disconnecting](Disconnecting)
-* [Nether Ceiling](Nether Ceiling)
+## Cheat Prevention
+* [Plugin: CraftIsland-AntiDisconnect](Disconnecting)
+* [Plugin: CraftIsland-AntiCeiling](Nether Ceiling)
+* [Plugin: CraftIsland-AntiXRay](AntiXRay)
 
 ## Useful Extras
-* [Chat](Chat)
-* [Compass and Clock](Compass and Clock)
+* [Plugin: CraftIsland-PrivateMessage](Chat)
+* [Plugin: CraftIsland-LocalChat](Chat)
+* [Plugin: CraftIsland-PartyChat](Chat)
+* [Plugin: CraftIsland-BetterCompass](Compass and Clock)
+* [Plugin: CraftIsland-BetterClock](Compass and Clock)
