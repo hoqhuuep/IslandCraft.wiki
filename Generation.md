@@ -1,1 +1,1 @@
-Essentially need to implement `world.getBiome(x, z)`. [Terrain Control](http://dev.bukkit.org/server-mods/terrain-control/) will do the rest.
+Essentially need to implement `world.getBiome(x, z)`. [Terrain Control](http://dev.bukkit.org/server-mods/terrain-control/) will do the rest (assuming that [this](https://github.com/Wickth/TerrainControl/issues/115) is implemented).
