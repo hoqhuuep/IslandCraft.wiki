@@ -7,7 +7,7 @@ Welcome to the CraftIslands-Generator wiki!
 * [Plugin: CraftIsland-Purchasing](https://github.com/hoqhuuep/CraftIslands/wiki/Purchasing)
 
 ## Cheat Prevention
-* [Plugin: CraftIsland-AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/Disconnecting)
+* [Plugin: CraftIsland-AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/AntiDisconnect)
 * [Plugin: CraftIsland-AntiCeiling](https://github.com/hoqhuuep/CraftIslands/wiki/Nether Ceiling)
 * [Plugin: CraftIsland-AntiXRay](https://github.com/hoqhuuep/CraftIslands/wiki/AntiXRay)
 
