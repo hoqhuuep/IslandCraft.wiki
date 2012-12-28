@@ -8,3 +8,7 @@ Right click with compass in hand to change target
 ## Better Clock
 Right click with clock in hand to display the exact time
 * `[INFO] The time is 8:30am`
+
+## Suicide
+Command to cause instant death
+* `/suicide`
