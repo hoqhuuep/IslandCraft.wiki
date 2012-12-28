@@ -1,20 +1,20 @@
 Welcome to the CraftIslands-Generator wiki!
 
 ## Islands
-* [Geometry](Geometry)
-* [Plugin: CraftIsland-Generation](Generation)
-* [Plugin: CraftIsland-Protection](Protection)
-* [Plugin: CraftIsland-Purchasing](Purchasing)
+* [Geometry](https://github.com/hoqhuuep/CraftIslands/wiki/Geometry)
+* [Plugin: CraftIsland-Generation](https://github.com/hoqhuuep/CraftIslands/wiki/Generation)
+* [Plugin: CraftIsland-Protection](https://github.com/hoqhuuep/CraftIslands/wiki/Protection)
+* [Plugin: CraftIsland-Purchasing](https://github.com/hoqhuuep/CraftIslands/wiki/Purchasing)
 
 ## Cheat Prevention
-* [Plugin: CraftIsland-AntiDisconnect](Disconnecting)
-* [Plugin: CraftIsland-AntiCeiling](Nether Ceiling)
-* [Plugin: CraftIsland-AntiXRay](AntiXRay)
+* [Plugin: CraftIsland-AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/Disconnecting)
+* [Plugin: CraftIsland-AntiCeiling](https://github.com/hoqhuuep/CraftIslands/wiki/Nether Ceiling)
+* [Plugin: CraftIsland-AntiXRay](https://github.com/hoqhuuep/CraftIslands/wiki/AntiXRay)
 
-## Chat Related
-* [Plugin: CraftIsland-PrivateMessage](Chat)
-* [Plugin: CraftIsland-LocalChat](Chat)
-* [Plugin: CraftIsland-PartyChat](Chat)
+## Chat
+* [Plugin: CraftIsland-PrivateMessage](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
+* [Plugin: CraftIsland-LocalChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
+* [Plugin: CraftIsland-PartyChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
 
 ## Useful Extras
 * [Plugin: CraftIsland-BetterCompass](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
