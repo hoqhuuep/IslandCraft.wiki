@@ -1,1 +1,1 @@
-Can probably use [Orebfuscator](http://dev.bukkit.org/server-mods/orebfuscator/)
+Could possibly use [Orebfuscator](http://dev.bukkit.org/server-mods/orebfuscator/).
