@@ -7,14 +7,14 @@ Welcome to the CraftIslands wiki!
 * [Plugin: CraftIsland-Purchasing](https://github.com/hoqhuuep/CraftIslands/wiki/Purchasing)
 
 ## Cheat Prevention
-* [Plugin: CraftIsland-AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/AntiDisconnect)
-* [Plugin: CraftIsland-AntiCeiling](https://github.com/hoqhuuep/CraftIslands/wiki/AntiCeiling)
-* [Plugin: CraftIsland-AntiXRay](https://github.com/hoqhuuep/CraftIslands/wiki/AntiXRay)
+* [Plugin: AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/AntiDisconnect)
+* [Plugin: AntiCeiling](https://github.com/hoqhuuep/CraftIslands/wiki/AntiCeiling)
+* [Plugin: AntiXRay](https://github.com/hoqhuuep/CraftIslands/wiki/AntiXRay)
 
 ## Chat
-* [Plugin: CraftIsland-PrivateMessage](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
-* [Plugin: CraftIsland-LocalChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
-* [Plugin: CraftIsland-PartyChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
+* [Plugin: PrivateMessage](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
+* [Plugin: LocalChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
+* [Plugin: PartyChat](https://github.com/hoqhuuep/CraftIslands/wiki/Chat)
 
 ## Useful Extras
 * [Plugin: BetterCompass](https://github.com/hoqhuuep/CraftIslands/wiki/Useful-Extras)
