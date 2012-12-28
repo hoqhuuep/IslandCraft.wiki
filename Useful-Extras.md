@@ -9,6 +9,6 @@ Right click with compass in hand to change target
 Right click with clock in hand to display the exact time
 * `[INFO] The time is 8:30am`
 
-## Suicide
+## Suicide Command
 Command to cause instant death
 * `/suicide`
