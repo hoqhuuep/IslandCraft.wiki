@@ -14,6 +14,8 @@ Sending a message:
 Receiving a message:
   * `[<player> -> local] <message>`
 
+Could possibly use [LocalChat](http://dev.bukkit.org/server-mods/localchat/).
+
 ## Party Chat
 Joining a party:
 * `/join <party>`
