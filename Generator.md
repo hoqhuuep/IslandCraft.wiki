@@ -1,6 +1,6 @@
 Essentially need to implement
 
-    public abstract Biome getBiome(final int x, final int z);
+    Biome getBiome(int x, int z);
 
 [Terrain Control](http://dev.bukkit.org/server-mods/terrain-control/) will do the rest (assuming that [this](https://github.com/Wickth/TerrainControl/issues/115) is implemented).
 
