@@ -2,9 +2,9 @@ Welcome to the CraftIslands wiki!
 
 ## Islands
 * [Geometry](https://github.com/hoqhuuep/CraftIslands/wiki/Geometry)
-* [Plugin: CraftIsland-Generator](https://github.com/hoqhuuep/CraftIslands/wiki/Generator)
-* [Plugin: CraftIsland-Protection](https://github.com/hoqhuuep/CraftIslands/wiki/Protection)
-* [Plugin: CraftIsland-Purchasing](https://github.com/hoqhuuep/CraftIslands/wiki/Purchasing)
+* [Plugin: CraftIslands-Generator](https://github.com/hoqhuuep/CraftIslands/wiki/Generator)
+* [Plugin: CraftIslands-Protection](https://github.com/hoqhuuep/CraftIslands/wiki/Protection)
+* [Plugin: CraftIslands-Purchasing](https://github.com/hoqhuuep/CraftIslands/wiki/Purchasing)
 
 ## Cheat Prevention
 * [Plugin: AntiDisconnect](https://github.com/hoqhuuep/CraftIslands/wiki/AntiDisconnect)
