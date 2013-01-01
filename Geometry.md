@@ -41,3 +41,10 @@ The size of an island is the side-length of the square. The margin is the number
 `island-margin: 64`
 
 ![Sample World](http://img600.imageshack.us/img600/6851/testyh.png)
+
+
+# New Island Shapes (WIP)
+
+A new island generator is in the works based largely on [this excellent article](http://www-cs-students.stanford.edu/~amitp/game-programming/polygon-map-generation/). The code is in dire need of cleaning up and optimisation...
+
+![Sample World](http://img703.imageshack.us/img703/8301/testywu.png)
