@@ -2,26 +2,26 @@
 
 ## Islands
 [IslandCraft](wiki) modifies the terrain generation to create an ocean with many islands; each island is a single biome. It allows players to purchase islands (with diamonds) which will be grief protected. Some islands are non-purchasable and regularly re-generate, allowing players to gather new resources without generating new chunks.
-* [Plugin: IslandCraft-Generator](Generator)
-* [Plugin: IslandCraft-Protection](Protection)
-* [Plugin: IslandCraft-Purchasing](Purchasing)
+* [Plugin: IslandCraft-Generator](wiki/Generator)
+* [Plugin: IslandCraft-Protection](wiki/Protection)
+* [Plugin: IslandCraft-Purchasing](wiki/Purchasing)
 
 ## Cheat Prevention
 Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Because of this, it is necessary to use anti-cheat plugins.
-* [Plugin: AntiDisconnect](AntiDisconnect)
-* [Plugin: AntiCeiling](AntiCeiling)
-* [Plugin: AntiXRay](AntiXRay)
+* [Plugin: AntiDisconnect](wiki/AntiDisconnect)
+* [Plugin: AntiCeiling](wiki/AntiCeiling)
+* [Plugin: AntiXRay](wiki/AntiXRay)
 * [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/) or [AntiCheat](http://dev.bukkit.org/server-mods/anticheat/)
 
 ## Chat
-* [Plugin: PrivateMessage](Chat)
-* [Plugin: LocalChat](Chat)
-* [Plugin: PartyChat](Chat)
+* [Plugin: PrivateMessage](wiki/Chat)
+* [Plugin: LocalChat](wiki/Chat)
+* [Plugin: PartyChat](wiki/Chat)
 
 ## Useful Extras
-* [Plugin: BetterCompass](Useful-Extras)
-* [Plugin: BetterClock](Useful-Extras)
-* [Plugin: SuicideCommand](Useful-Extras)
+* [Plugin: BetterCompass](wiki/Useful-Extras)
+* [Plugin: BetterClock](wiki/Useful-Extras)
+* [Plugin: SuicideCommand](wiki/Useful-Extras)
 
 In [IslandCraft](wiki) there will be no teleporting commands. No `/spawn`, no `/home`, no `/tpa`, no nothing. These commands break PVP, reduce immersion and discourage players from using the available transportation methods such as [minecarts](http://www.minecraftwiki.net/wiki/Minecart), [boats](http://www.minecraftwiki.net/wiki/Boat) and [horses](http://www.minecraftwiki.net/wiki/Horses).
 
