@@ -1,4 +1,4 @@
-Protection will be handled by [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/).
+Protection is handled by [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/).
 
 ## Where
 When an island is:
