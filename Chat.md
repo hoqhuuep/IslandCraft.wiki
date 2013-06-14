@@ -24,17 +24,17 @@ Joining a party:
 Leaving current party:
 * `/leave`
   * `[INFO] You are no longer a member of <party>.`
-  * `[WARNING] You are not a member of any party.`
+  * `[INFO] You are not a member of any party.`
 
 Role call:
 * `/members`
   * `[INFO] Members: [1, 2, ...]`
-  * `[WARNING] You are not a member of any party.`
+  * `[INFO] You are not a member of any party.`
 
 Sending a message:
 * `/p <message>`
   * `[hoqhuuep -> <party>] <message>`
-  * `[WARNING] You are not a member of any party.`
+  * `[INFO] You are not a member of any party.`
 
 Receiving a message:
   * `[<player> -> <party>] <message>`
