@@ -10,7 +10,7 @@ When an island is:
 A visible region is created for that island. Also protected regions are created for that island and all adjacent islands.
 
 ## Protected Regions
-* Protected regions do not have enter/leave messages and are not visible on Dynmap.
+* Protected regions do not have enter/leave messages and are not visible on [Dynmap](http://dev.bukkit.org/server-mods/dynmap/).
 * No players have permissions outside of protected regions
 * No players have permissions on reserved, available or abandoned islands
 * All players have permissions on public islands
@@ -46,4 +46,4 @@ Visible regions are smaller regions containing the area of an island which does 
 * Visible regions are displayed on [Dynmap](http://dev.bukkit.org/server-mods/dynmap/)
 
 ## Sub-Regions
-Owners of islands are able to create sub-regions to relax some of the rules for chosen players. This is useful when creating bridges/tunnels between adjacent islands. This uses the default WorldGuard player interface.
+Owners of islands are able to create sub-regions to relax some of the rules for chosen players. This is useful when creating bridges/tunnels between adjacent islands. This uses the default [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/) player interface.
