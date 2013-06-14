@@ -1,26 +1,26 @@
 Welcome to the [IslandCraft](wiki) wiki!
 
 ## Islands
-* [Geometry](https://github.com/hoqhuuep/CraftIslands/wiki/Geometry)
-* [Plugin: IslandCraft-Generator](https://github.com/hoqhuuep/IslandCraft/wiki/Generator)
-* [Plugin: IslandCraft-Protection](https://github.com/hoqhuuep/IslandCraft/wiki/Protection)
-* [Plugin: IslandCraft-Purchasing](https://github.com/hoqhuuep/IslandCraft/wiki/Purchasing)
+* [Geometry](Geometry)
+* [Plugin: IslandCraft-Generator](Generator)
+* [Plugin: IslandCraft-Protection](Protection)
+* [Plugin: IslandCraft-Purchasing](Purchasing)
 
 ## Cheat Prevention
-* [Plugin: AntiDisconnect](https://github.com/hoqhuuep/IslandCraft/wiki/AntiDisconnect)
-* [Plugin: AntiCeiling](https://github.com/hoqhuuep/IslandCraft/wiki/AntiCeiling)
-* [Plugin: AntiXRay](https://github.com/hoqhuuep/IslandCraft/wiki/AntiXRay)
+* [Plugin: AntiDisconnect](AntiDisconnect)
+* [Plugin: AntiCeiling](AntiCeiling)
+* [Plugin: AntiXRay](AntiXRay)
 * [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/) or [AntiCheat](http://dev.bukkit.org/server-mods/anticheat/)
 
 ## Chat
-* [Plugin: PrivateMessage](https://github.com/hoqhuuep/IslandCraft/wiki/Chat)
-* [Plugin: LocalChat](https://github.com/hoqhuuep/IslandCraft/wiki/Chat)
-* [Plugin: PartyChat](https://github.com/hoqhuuep/IslandCraft/wiki/Chat)
+* [Plugin: PrivateMessage](Chat)
+* [Plugin: LocalChat](Chat)
+* [Plugin: PartyChat](Chat)
 
 ## Useful Extras
-* [Plugin: BetterCompass](https://github.com/hoqhuuep/IslandCraft/wiki/Useful-Extras)
-* [Plugin: BetterClock](https://github.com/hoqhuuep/IslandCraft/wiki/Useful-Extras)
-* [Plugin: SuicideCommand](https://github.com/hoqhuuep/IslandCraft/wiki/Useful-Extras)
+* [Plugin: BetterCompass](Useful-Extras)
+* [Plugin: BetterClock](Useful-Extras)
+* [Plugin: SuicideCommand](Useful-Extras)
 
 ## Scalability Issues
 * One world spawn
