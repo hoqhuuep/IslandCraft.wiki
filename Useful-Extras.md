@@ -12,6 +12,5 @@ Right click with [clock](http://www.minecraftwiki.net/wiki/Clock) in hand to dis
     [INFO] The time is 08:30
 
 ## Suicide Command
-Command to cause instant death
 
     /suicide
