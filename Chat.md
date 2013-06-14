@@ -1,4 +1,4 @@
-Chatting is a critical part of the social interaction in MineCraft. The default chat system is a bit too basic for a scalable server. The following additions will be included.
+Chatting is a critical part of the social interaction in [MineCraft](https://minecraft.net/). The default chat system is a bit too simplistic for a scalable server. The following additions will be included.
 
 ## Private Messages
 Sending a message:
