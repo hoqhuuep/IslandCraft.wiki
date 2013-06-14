@@ -6,9 +6,8 @@ Essentially need to implement
 
 ## Parameters
 
-`island-size: <blocks>`
-
-`island-margin: <blocks>`
+    island-size: <blocks>
+    island-margin: <blocks>
 
 ## Algorithm
 
