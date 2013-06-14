@@ -1,4 +1,4 @@
-Welcome to the [IslandCraft](Home) wiki!
+Welcome to the [IslandCraft](wiki) wiki!
 
 ## Islands
 * [Geometry](https://github.com/hoqhuuep/CraftIslands/wiki/Geometry)
