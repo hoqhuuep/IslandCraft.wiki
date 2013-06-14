@@ -7,7 +7,7 @@ When an island is:
 * Set as public
 * Set as abandoned
 
-A visible region for that island is created. Also protected regions are created for that island and all adjacent islands.
+A visible region is created for that island. Also protected regions are created for that island and all adjacent islands.
 
 ## Protected Regions
 * Protected regions do not have enter/leave messages and are not visible on Dynmap.
