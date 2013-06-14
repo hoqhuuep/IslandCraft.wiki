@@ -23,9 +23,9 @@ Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Bec
 * [Plugin: BetterClock](wiki/Useful-Extras)
 * [Plugin: SuicideCommand](wiki/Useful-Extras)
 
-In [IslandCraft](wiki) there will be no teleporting commands. No `/spawn`, no `/home`, no `/tpa`, no nothing. These commands break PVP, reduce immersion and discourage players from using the available transportation methods such as [minecarts](http://www.minecraftwiki.net/wiki/Minecart), [boats](http://www.minecraftwiki.net/wiki/Boat) and [horses](http://www.minecraftwiki.net/wiki/Horses).
+In [IslandCraft](wiki) there will be no teleporting commands. No `/spawn`, no `/home`, no `/back`, no `/tpa`, no nothing. These commands break PVP, reduce immersion and discourage players from using the available transportation methods such as [minecarts](http://www.minecraftwiki.net/wiki/Minecart), [boats](http://www.minecraftwiki.net/wiki/Boat) and [horses](http://www.minecraftwiki.net/wiki/Horses).
 
-The behaviour of [beds](http://www.minecraftwiki.net/wiki/Bed) will be slightly modified. Using a bed will set the player's spawn point, regardless of whether it is day or night. A player will not be able to use a bed in a protected area they do not have permission in.
+The behaviour of [beds](http://www.minecraftwiki.net/wiki/Bed) is slightly modified. Using a bed sets the player's spawn point regardless of day or night. The player will not be able to use a bed in a protected area they do not have permissions in.
 
 ## Scalability Issues
 Vanilla [Minecraft](https://minecraft.net/) has several fundamental scalability issues. These will be addressed as solutions become apparent.
