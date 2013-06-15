@@ -1,3 +1,8 @@
+## Better Clock
+Right click with [clock](http://www.minecraftwiki.net/wiki/Clock) in hand to display the exact time
+
+    [INFO] The time is 08:30
+
 ## Better Compass
 Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to change target. Shift right click to go backwards through list.
 
@@ -5,11 +10,6 @@ Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to
     [INFO] Compass now pointing to bed
     [INFO] Compass now pointing to death point
     [INFO] Compass now pointing to <island>
-
-## Better Clock
-Right click with [clock](http://www.minecraftwiki.net/wiki/Clock) in hand to display the exact time
-
-    [INFO] The time is 08:30
 
 ## Suicide Command
 
