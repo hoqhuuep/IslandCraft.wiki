@@ -19,7 +19,7 @@ Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Bec
 * [Plugin: PartyChat](wiki/Chat)
 
 ## Useful Extras
-* [Plugin: BetterCompass](wiki/Useful-Extras)
+* [Plugin: BetterCompass](wiki/Useful-Extras#BetterCompass)
 * [Plugin: BetterClock](wiki/Useful-Extras)
 * [Plugin: SuicideCommand](wiki/Useful-Extras)
 
