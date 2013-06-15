@@ -3,7 +3,7 @@ Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to
 
     [INFO] Compass now pointing to spawn
     [INFO] Compass now pointing to bed
-    [INFO] Compass now pointing to tombstone
+    [INFO] Compass now pointing to death point
     [INFO] Compass now pointing to <island>
 
 ## Better Clock
