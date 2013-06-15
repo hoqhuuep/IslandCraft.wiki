@@ -14,9 +14,9 @@ Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Bec
 * [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/) or [AntiCheat](http://dev.bukkit.org/server-mods/anticheat/)
 
 ## Chat
-* [Plugin: PrivateMessage](wiki/Chat)
-* [Plugin: LocalChat](wiki/Chat)
-* [Plugin: PartyChat](wiki/Chat)
+* [Plugin: PrivateMessage](wiki/Chat#private-message)
+* [Plugin: LocalChat](wiki/Chat#local-chat)
+* [Plugin: PartyChat](wiki/Chat#party-chat)
 
 ## Useful Extras
 * [Plugin: BetterCompass](wiki/Useful-Extras#better-compass)
