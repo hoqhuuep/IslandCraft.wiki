@@ -1,5 +1,5 @@
 ## Better Compass
-Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to change target
+Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to change target. Shift right click to go backwards through list.
 
     [INFO] Compass now pointing to spawn
     [INFO] Compass now pointing to bed
