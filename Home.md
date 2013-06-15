@@ -19,9 +19,9 @@ Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Bec
 * [Plugin: PartyChat](wiki/Chat)
 
 ## Useful Extras
-* [Plugin: BetterCompass](wiki/Useful-Extras#BetterCompass)
-* [Plugin: BetterClock](wiki/Useful-Extras)
-* [Plugin: SuicideCommand](wiki/Useful-Extras)
+* [Plugin: BetterCompass](wiki/Useful-Extras#better-compass)
+* [Plugin: BetterClock](wiki/Useful-Extras#better-clock)
+* [Plugin: SuicideCommand](wiki/Useful-Extras#suicide-command)
 
 In [IslandCraft](wiki) there are no teleporting commands. No `/spawn`, no `/home`, no `/back`, no `/tpa`, no nothing. These commands break PVP, reduce immersion and discourage players from using the available transportation methods such as [minecarts](http://www.minecraftwiki.net/wiki/Minecart), [boats](http://www.minecraftwiki.net/wiki/Boat) and [horses](http://www.minecraftwiki.net/wiki/Horses).
 
