@@ -72,6 +72,8 @@ To get information about an island, stand on it and use the following command:
 
     /examine
 
+    [INFO] You cannot examine the ocean
+
 Result for private islands:
 
     [INFO] Private Island:
