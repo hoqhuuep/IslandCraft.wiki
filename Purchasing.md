@@ -23,7 +23,7 @@ The cost of an island increases with the number islands the player owns.
 
 Attempting to purchase an island without sufficient funds displays a helpful message:
 
-    [INFO] You need <N> diamonds in your hand to purchase this island
+    [INFO] You need <N> diamonds in your inventory to purchase this island
 
 ## Abandoning an Island
 An owned island can be abandoned while standing on it:
