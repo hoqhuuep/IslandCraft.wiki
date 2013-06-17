@@ -81,7 +81,7 @@ Result for private islands:
     [INFO]   Biome: <biome>
     [INFO]   Owner: <player>
     [INFO]   Members: [<player>, <player>, ...]
-    [INFO]   Taxes Paid: <n> days
+    [INFO]   Tax Paid: <n> days
 
 Result for public islands:
 
