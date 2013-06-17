@@ -21,22 +21,22 @@ Could possibly use [LocalChat](http://dev.bukkit.org/server-mods/localchat/).
 ## Party Chat
 Joining a party:
 * `/join <party>`
-  * `[INFO] You are now a member of <party>.`
+  * `[INFO] You are now a member of <party>`
 
 Leaving current party:
 * `/leave`
-  * `[INFO] You are no longer a member of <party>.`
-  * `[INFO] You are not a member of any party.`
+  * `[INFO] You are no longer a member of <party>`
+  * `[INFO] You are not a member of any party`
 
 Role call:
 * `/members`
   * `[INFO] Members: [1, 2, ...]`
-  * `[INFO] You are not a member of any party.`
+  * `[INFO] You are not a member of any party`
 
 Sending a message:
 * `/p <message>`
   * `[hoqhuuep -> <party>] <message>`
-  * `[INFO] You are not a member of any party.`
+  * `[INFO] You are not a member of any party`
 
 Receiving a message:
   * `[<player> -> <party>] <message>`
