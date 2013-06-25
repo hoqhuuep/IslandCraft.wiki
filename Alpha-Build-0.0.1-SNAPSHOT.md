@@ -38,7 +38,7 @@ Run "test-server\run.bat" once more, when it's done initialising stop the server
 
 ## IslandCraft (finally!)
 
-Download IslandCraft. (LINK COMING SOON!). Place the JAR file in your plugins folder as "test-server\plugins\IslandCraft-0.0.1-SNAPSHOT.jar".
+Download IslandCraft. (http://dev.bukkit.org/bukkit-plugins/islandcraft/files/1-island-craft-0-0-1-snapshot/). Place the JAR file in your plugins folder as "test-server\plugins\IslandCraft-0.0.1-SNAPSHOT.jar".
 
 Open up "test-server\plugins\TerrainControl\worlds\world\WorldConfig.ini". Change "BiomeMode" from "Normal" to "IslandCraft".
 
