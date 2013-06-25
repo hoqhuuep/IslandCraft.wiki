@@ -88,7 +88,7 @@ Type `/waypoint list` to see a list of your waypoints. Type `/waypoint remove He
 
 Finally try `/waypoint set Spawn` to set your waypoint without needing to scroll thought the list.
 
-## Other
+# Other
 
 I'd especially like to hear feedback from people testing with a few friends on a server. Particularly with the chat commands to verify that they are working as expected. Also try things out in the nether and the end, you should get sensible warnings but I might have missed something.
 
