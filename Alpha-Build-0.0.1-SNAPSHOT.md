@@ -92,6 +92,8 @@ Finally try `/waypoint set Spawn` to set your waypoint without needing to scroll
 
 I'd especially like to hear feedback from people testing with a few friends on a server. Particularly with the chat commands to verify that they are working as expected. Also try things out in the nether and the end, you should get sensible warnings but I might have missed something.
 
+You can play with the settings in "test-server\plugins\IslandCraft\config.yml", I recommend deleting the world folder "test-server\world" after making changes to the world generation.
+
 There is still a lot of work for me to do before the next release. When that comes out you can expect some or all of the following:
 * Spawn point fixed to (x:0, y:top, z:0), spawn island reserved so that no one can mine/build there or purchase it.
 * Resource islands which cannot be claimed but everyone can mine. This will include the 6 islands adjacent to spawn and a configurable percentage of all other islands.
