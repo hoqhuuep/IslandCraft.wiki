@@ -54,7 +54,7 @@ Hopefully you'll spawn on an island, if not you should be able to swim to one pr
 
 Try typing `/examine`. It should tell you some incomplete yet correct information about the island you are on.
 
-Try typing `/abandon`, `\rename test` and `\purchase`. You should receive a helpful warning for each.
+Try typing `/abandon`, `/rename test` and `/purchase`. You should receive a helpful warning for each.
 
 Cheat in some diamonds (`give <yourname> diamond 64` in the server console). Try `/purchase` again, it should work this time. Try `/examine` and `/rename test` again, they should work. You can also `/abandon` if you wish.
 
