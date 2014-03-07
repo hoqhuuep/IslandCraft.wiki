@@ -1,4 +1,4 @@
-[IslandCraft](wiki) is (read: will be) a [Minecraft](https://minecraft.net/) multiplayer server mod. It makes several integrated changes to the game which enhance the experience on public multiplayer survival servers.
+[IslandCraft](wiki) is a [Minecraft](https://minecraft.net/) multiplayer server mod. It makes several integrated changes to the game which enhance the experience on public multiplayer survival servers.
 
 ## Islands
 [IslandCraft](wiki) modifies the terrain generation to create an ocean with many islands; each island is a single biome. It allows players to purchase islands (with diamonds) which will be grief protected. Some islands are non-purchasable and regularly regenerate, allowing players to gather new resources without generating new chunks.
