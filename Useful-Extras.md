@@ -9,8 +9,14 @@ Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to
     [INFO] Compass now pointing to spawn
     [INFO] Compass now pointing to bed
     [INFO] Compass now pointing to death point
-    [INFO] Compass now pointing to nearest player
-    [INFO] Compass now pointing to <island>
+
+    /waypoint add <name...>
+
+    /waypoint remove <name...>
+
+    /waypoint set <name...>
+
+    /waypoint list
 
 ## Suicide Command
 
