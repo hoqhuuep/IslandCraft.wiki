@@ -10,13 +10,10 @@ Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to
     [INFO] Compass now pointing to bed
     [INFO] Compass now pointing to death point
 
-    /waypoint add <name...>
-
-    /waypoint remove <name...>
-
-    /waypoint set <name...>
-
-    /waypoint list
+`/waypoint add <name...>`
+`/waypoint remove <name...>`
+`/waypoint set <name...>`
+`/waypoint list`
 
 ## Suicide Command
 
