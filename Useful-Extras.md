@@ -1,9 +1,9 @@
-## Better Clock
+## IslandCraft-Clock
 Right click with [clock](http://www.minecraftwiki.net/wiki/Clock) in hand to display the exact time
 
     [INFO] The time is 08:30
 
-## Better Compass
+## IslandCraft-Compass
 Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to change target. Shift right click to go backwards through list.
 
     [INFO] Compass now pointing to spawn
@@ -18,6 +18,6 @@ Right click with [compass](http://www.minecraftwiki.net/wiki/Compass) in hand to
 
 `/waypoint list`
 
-## Suicide Command
+## IslandCraft-Suicide
 
     /suicide
