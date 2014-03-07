@@ -54,3 +54,76 @@ Download Dynmap. (I used this version for my testing: http://dev.bukkit.org/bukk
 Download IslandCraft. (_link coming soon!_) Place the JAR files in your plugins folder as "test-server\plugins\IslandCraft-*-0.0.2-SNAPSHOT.jar".
 
 Delete the folder "test-server\world". Run "test-server\run.bat". Your test server is now running IslandCraft! :D
+
+## Usage (more details to come...)
+
+### IslandCraft-WorldGenerator
+This is the heart of IslandCraft. Changes the biome distribution of the world to create an ocean filled with islands, each with a configurable set of biomes.
+
+### IslandCraft-RealEstate
+Allows players to claim islands. Relatively useless without IslandCraft-WorldGuard and/or IslandCraft-Dynmap.
+* `/island examine` show information about the island you are standing on
+* `/island purchase` purchase the island you are standing on
+* `/island rename <name...>` give the island you are standing on a new name
+* `/island tax` pay 500 minecraft days worth of tax for the island you are standing on (if tax reaches 0, island will be repossessed)
+* `/island abandon` abandon the island you are standing on
+
+Admin only commands
+* `/icset owner <player>` sets the owner of the island you're standing on
+* `/icset title <name...>` renames the island you're standing on (regardless of owner)
+* `/icset status <status>` sets the status of the island you're standing on
+* `/icset tax <days>` sets how much tax has been paid for the island you're standing on
+
+### IslandCraft-Compass
+Allows players to create waypoints which can then be tracked with a compass.
+* Right click with a compass in hand to cycle through waypoints
+* Shift + right click with a compass in hand to cycle backwards through waypoints
+* `/waypoint add <name...>` create a waypoint at your current location
+* `/waypoint remove <name...>` remove a waypoint
+* `/waypoint list` list your waypoints
+* `/waypoint set <name...>` sets the current waypoint
+
+### IslandCraft-WorldGuard
+Automatically creates WorldGuard regions around each island. Please do not allow players to claim WorldGuard regions or add/remove region owners, this will cause issues. Suggested permissions are:
+
+    - worldguard.region.list.own
+    - worldguard.region.info.member.*
+    - worldguard.region.addmember.own.*
+    - worldguard.region.removemember.own.*
+    - worldguard.region.flag.regions.own.*
+    - worldguard.region.flag.flags.build.*
+    - worldguard.region.flag.flags.use.*
+    - worldguard.region.flag.flags.chest-access.*
+    - worldguard.region.flag.flags.sleep.*
+    - worldguard.region.flag.flags.lighter.*
+    - worldguard.region.flag.flags.entity-item-frame-destroy.*
+    - worldguard.region.flag.flags.entity-painting-destroy.*
+    - worldguard.region.flag.flags.creeper-explosion.*
+    - worldguard.region.flag.flags.enderman-grief.*
+    - worldguard.region.flag.flags.enderdragon-block-damage.*
+    - worldguard.region.flag.flags.ghast-fireball.*
+    - worldguard.region.flag.flags.tnt.*
+    - worldguard.region.flag.flags.vehicle-place.*
+    - worldguard.region.flag.flags.vehicle-destroy.*
+
+### IslandCraft-Dynmap
+Adds a layer to your Dynmap for IslandCraft. This shows areas around each island which when clicked on displays information about that island.
+
+### IslandCraft-Clock
+Right click with a clock in hand to be sent a message with the exact time.
+
+### IslandCraft-Suicide
+Adds `/suicide` command. Just a more explicit command than `/kill`. If you use this I suggest removing permissions for `/kill`.
+
+### IslandCraft-PartyChat
+Allows players to hold group conversations
+* `/party join <name...>` join a chat party
+* `/party leave` leave your chat party
+* `/party members` display the members of your party
+* `/p <message...>` sends a message to all members of your party
+
+### IslandCraft-LocalChat
+Adds `/l <message...>` command. Sends a message to all players within a radius (default 128 blocks)
+
+### IslandCraft-PrivateMessage
+Adds `/m <player> <message...>` command. Sends a message to a particular player.
