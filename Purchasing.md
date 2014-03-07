@@ -1,7 +1,7 @@
 ## Purchasing an Iisland
 An available island can be purchased while standing on it:
 
-    /purchase
+    /island purchase
 
 Attempting to purchase the ocean displays a helpful message:
 
@@ -28,7 +28,7 @@ Attempting to purchase an island without sufficient funds displays a helpful mes
 ## Abandoning an Island
 An owned island can be abandoned while standing on it:
 
-    /abandon
+    /island abandon
 
 This command gives up ownership of the island. It will be regenerated in 7 days. Within this time it may be purchased by any player in its current state.
 
@@ -43,12 +43,12 @@ Transferring an island can be achieved by the owner abandoning the island, then 
 ## Naming an Island
 An owned island can be renamed while standing on it:
 
-    /rename <name>
+    /island rename <name...>
 
 ## Paying Taxes
 Tax can be paid for an owned island while standing on it:
 
-    /tax
+    /island tax
 
 * Tax must be paid to maintain ownership of an island.
 * Paying tax secures ownership of an island for 1 week.
@@ -70,7 +70,7 @@ This prevents players from gaining more than a few islands.
 ## Examining an Island
 To get information about an island, stand on it and use the following command:
 
-    /examine
+    /island examine
 
     [INFO] You cannot examine the ocean
 
@@ -110,8 +110,3 @@ Result for abandoned islands:
     [INFO]   Biome: <biome>
     [INFO]   Previous Owner: <player>
     [INFO]   Regeneration: <n> days
-
-## Adding Members to an Island
-
-    /addmember <player>
-    /removemember <player>
