@@ -9,7 +9,7 @@ When an island is:
 
 A visible region is created for that island. Also protected regions are created for that island and all adjacent islands.
 
-## Protected Regions
+## IslandCraft-WorldGuard
 * Protected regions do not have enter/leave messages and are not visible on [Dynmap](http://dev.bukkit.org/server-mods/dynmap/).
 * No players have permissions outside of protected regions
 * No players have permissions on reserved, available or abandoned islands
@@ -39,7 +39,7 @@ A visible region is created for that island. Also protected regions are created 
 * Fire cannot spread between regions
 * Pistons cannot push or pull blocks between regions
 
-## Visible Regions
+## IslandCraft-Dynmap
 Visible regions are smaller regions containing the area of an island which does not overlap any regions from adjacent islands.
 * When a player enters a visible region they receive a message: `[INFO] Welcome to <island>`
 * When a player leaves a visible region they receive a message: `[INFO] Now leaving <island>`
