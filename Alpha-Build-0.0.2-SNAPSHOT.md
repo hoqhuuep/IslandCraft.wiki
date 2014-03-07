@@ -74,15 +74,6 @@ Admin only commands
 * `/icset status <status>` sets the status of the island you're standing on
 * `/icset tax <days>` sets how much tax has been paid for the island you're standing on
 
-### IslandCraft-Compass
-Allows players to create waypoints which can then be tracked with a compass.
-* Right click with a compass in hand to cycle through waypoints
-* Shift + right click with a compass in hand to cycle backwards through waypoints
-* `/waypoint add <name...>` create a waypoint at your current location
-* `/waypoint remove <name...>` remove a waypoint
-* `/waypoint list` list your waypoints
-* `/waypoint set <name...>` sets the current waypoint
-
 ### IslandCraft-WorldGuard
 Automatically creates WorldGuard regions around each island. Please do not allow players to claim WorldGuard regions or add/remove region owners, this will cause issues. Suggested permissions are:
 
@@ -108,6 +99,15 @@ Automatically creates WorldGuard regions around each island. Please do not allow
 
 ### IslandCraft-Dynmap
 Adds a layer to your Dynmap for IslandCraft. This shows areas around each island which when clicked on displays information about that island.
+
+### IslandCraft-Compass
+Allows players to create waypoints which can then be tracked with a compass.
+* Right click with a compass in hand to cycle through waypoints
+* Shift + right click with a compass in hand to cycle backwards through waypoints
+* `/waypoint add <name...>` create a waypoint at your current location
+* `/waypoint remove <name...>` remove a waypoint
+* `/waypoint list` list your waypoints
+* `/waypoint set <name...>` sets the current waypoint
 
 ### IslandCraft-Clock
 Right click with a clock in hand to be sent a message with the exact time.
