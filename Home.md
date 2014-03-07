@@ -7,13 +7,6 @@
 * [Plugin: IslandCraft-WorldGuard](wiki/Protection)
 * [Plugin: IslandCraft-Dynmap](wiki/Protection)
 
-## Cheat Prevention
-Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Because of this, it is necessary to use anti-cheat plugins.
-* [Plugin: AntiDisconnect](wiki/AntiDisconnect)
-* [Plugin: AntiCeiling](wiki/AntiCeiling)
-* [Plugin: AntiXRay](wiki/AntiXRay)
-* [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/) or [AntiCheat](http://dev.bukkit.org/server-mods/anticheat/)
-
 ## Chat
 * [Plugin: IslandCraft-PrivateMessage](wiki/Chat#private-message)
 * [Plugin: IslandCraft-LocalChat](wiki/Chat#local-chat)
@@ -24,9 +17,16 @@ Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Bec
 * [Plugin: IslandCraft-Compass](wiki/Useful-Extras#wiki-islandcraft-compass)
 * [Plugin: IslandCraft-Suicide](wiki/Useful-Extras#wiki-islandcraft-suicide)
 
+**TODO:** The behaviour of [beds](http://www.minecraftwiki.net/wiki/Bed) will be slightly modified. Using a bed sets the player's spawn point regardless of day or night. The player will not be able to use a bed in a protected area they do not have permissions in.
+
 In [IslandCraft](wiki) there are no teleporting commands. No `/spawn`, no `/home`, no `/back`, no `/tpa`, no nothing. These commands break PVP, reduce immersion and discourage players from using the available transportation methods such as [minecarts](http://www.minecraftwiki.net/wiki/Minecart), [boats](http://www.minecraftwiki.net/wiki/Boat) and [horses](http://www.minecraftwiki.net/wiki/Horses).
 
-**TODO:** The behaviour of [beds](http://www.minecraftwiki.net/wiki/Bed) will be slightly modified. Using a bed sets the player's spawn point regardless of day or night. The player will not be able to use a bed in a protected area they do not have permissions in.
+## TODO: Cheat Prevention
+Whilst [IslandCraft](wiki) prevents griefing, it encourages PVP interaction. Because of this, it is necessary to use anti-cheat plugins.
+* [Plugin: AntiDisconnect](wiki/AntiDisconnect)
+* [Plugin: AntiCeiling](wiki/AntiCeiling)
+* [Plugin: AntiXRay](wiki/AntiXRay)
+* [NoCheatPlus](http://dev.bukkit.org/server-mods/nocheatplus/) or [AntiCheat](http://dev.bukkit.org/server-mods/anticheat/)
 
 ## Scalability Issues
 Vanilla [Minecraft](https://minecraft.net/) has several fundamental scalability issues. These will be addressed as solutions become apparent.
