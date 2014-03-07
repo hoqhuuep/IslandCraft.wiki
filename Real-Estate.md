@@ -1,4 +1,4 @@
-## Purchasing an Iisland
+## IslandCraft-RealEstate
 An available island can be purchased while standing on it:
 
     /island purchase
