@@ -127,3 +127,11 @@ Adds `/l <message...>` command. Sends a message to all players within a radius (
 
 ### IslandCraft-PrivateMessage
 Adds `/m <player> <message...>` command. Sends a message to a particular player.
+
+## Other
+
+I'd especially like to hear feedback from people testing with a few friends on a server. Particularly with the chat commands to verify that they are working as expected. Also try things out in the nether and the end, you should get sensible warnings but I might have missed something.
+
+You can play with the settings in "test-server\plugins\IslandCraft-*\config.yml", I recommend deleting the world folder "test-server\world" after making changes to the world generation.
+
+Finally, thanks a heap for your support and feedback! I'm glad that other people are as excited to play IslandCraft as I am :)
