@@ -75,6 +75,8 @@ Admin only commands
 * `/icset tax <days>` sets how much tax has been paid for the island you're standing on
 
 ### IslandCraft-WorldGuard
+_Requires both IslandCraft-RealEstate and WorldEdit/WorldGuard._
+
 Automatically creates WorldGuard regions around each island. Please do not allow players to claim WorldGuard regions or add/remove region owners, this will cause issues. Suggested permissions are:
 
     - worldguard.region.list.own
@@ -98,6 +100,8 @@ Automatically creates WorldGuard regions around each island. Please do not allow
     - worldguard.region.flag.flags.vehicle-destroy.*
 
 ### IslandCraft-Dynmap
+_Requires both IslandCraft-RealEstate and Dynmap._
+
 Adds a layer to your Dynmap for IslandCraft. This shows areas around each island which when clicked on displays information about that island.
 
 ### IslandCraft-Compass
