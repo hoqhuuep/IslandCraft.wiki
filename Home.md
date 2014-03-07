@@ -3,7 +3,7 @@
 ## Islands
 [IslandCraft](wiki) modifies the terrain generation to create an ocean with many islands; each island is a single biome. It allows players to purchase islands (with diamonds) which will be grief protected. Some islands are non-purchasable and regularly regenerate, allowing players to gather new resources without generating new chunks.
 * [Plugin: IslandCraft-WorldGenerator](wiki/Generator)
-* [Plugin: IslandCraft-RealEstate](wiki/RealEstate)
+* [Plugin: IslandCraft-RealEstate](wiki/Real-Estate)
 * [Plugin: IslandCraft-WorldGuard](wiki/Protection)
 * [Plugin: IslandCraft-Dynmap](wiki/Protection)
 
