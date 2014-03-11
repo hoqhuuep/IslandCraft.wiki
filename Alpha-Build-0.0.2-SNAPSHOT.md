@@ -51,7 +51,7 @@ Download Dynmap. (I used this version for my testing: http://dev.bukkit.org/bukk
 
 ## IslandCraft
 
-Download IslandCraft. (_link coming soon!_) Place the JAR files in your plugins folder as "test-server\plugins\IslandCraft-*-0.0.2-SNAPSHOT.jar".
+Download IslandCraft. (http://dev.bukkit.org/bukkit-plugins/islandcraft/files/) Place the JAR files in your plugins folder as "test-server\plugins\IslandCraft-*-0.0.2-SNAPSHOT.jar".
 
 Delete the folder "test-server\world". Run "test-server\run.bat". Your test server is now running IslandCraft! :D
 
