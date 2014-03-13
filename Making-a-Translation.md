@@ -8,7 +8,7 @@ If you would like to help out by providing a translation of IslandCraft, the pro
 * https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-PrivateMessage/src/main/resources/config.yml
 * https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-RealEstate/src/main/resources/config.yml
 
-Most of these have a "message" section. This allows you to customize every message sent to a player. The messages include [[color codes|http://minecraft.gamepedia.com/Formatting_codes#Color_codes]]. Please keep the same conventions for these. The messages are used as Java [[format strings|http://docs.oracle.com/javase/6/docs/api/java/util/Formatter.html#syntax]] (if this doesn't mean anything to you, just know that "%s" is replaced by a parameter such as a player name).
+These files are in YAML format, [[this|http://yaml-online-parser.appspot.com/]] is a useful tool for checking that you haven't made any syntax errors. Most of these have a "message" section. This allows you to customize every message sent to a player. The messages include [[color codes|http://minecraft.gamepedia.com/Formatting_codes#Color_codes]]. Please keep the same conventions for these. The messages are used as Java [[format strings|http://docs.oracle.com/javase/6/docs/api/java/util/Formatter.html#syntax]] (if this doesn't mean anything to you, just know that "%s" is replaced by a parameter such as a player name).
 
 For the IslandCraft-Dynmap config, all you need to update is the "description" sections. These are in HTML format.
 
