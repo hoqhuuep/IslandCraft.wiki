@@ -34,14 +34,6 @@ Needs to become this (you can call the new world what ever you want, it doesn't 
       world_islandcraft:
         ...
 
-If you want more than one IslandCraft world, just duplicate this section like so:
-
-    worlds:
-      world_islandcraft_1:
-        ...
-      world_islandcraft_2:
-        ...
-
 Now that you've configured IslandCraft to use the world you're about to create you can start up the server. It's critical that you do this configuration before starting the server because otherwise IslandCraft will begin controlling your default world.
 
 Once your server is running, use multiverse to create the new world(s).
