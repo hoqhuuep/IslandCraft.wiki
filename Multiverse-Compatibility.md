@@ -12,12 +12,9 @@ Place the Multiverse-Core and IslandCraft jar files in your server/plugins folde
  * server
     * plugins
        * Multiverse-Core-{version}.jar
-       * IslandCraft-RealEstate-{version}.jar
-       * IslandCraft-WorldGenerator-{version}.jar
-       * IslandCraft-RealEstate
-          * config.yml (*copied from IslandCraft-RealEstate-{version}.jar*)
-       * IslandCraft-WorldGenerator
-          * config.yml (*copied from IslandCraft-WorldGenerator-{version}.jar*)
+       * IslandCraft-Core-{version}.jar
+       * IslandCraft-Core
+          * config.yml (*copied from IslandCraft-Core-{version}.jar*)
        * {other plugins...}
     * craftbukkit-{version}.jar
     * {etc...}
