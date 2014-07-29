@@ -18,9 +18,9 @@ Please provide your feedback on the BukkitDev Forum here: ...Link coming soon...
 
 # Installation Procedure
 
-Create a folder for your server. For example "test-server"
-
 ### CraftBukkit
+
+Create a folder for your server. For example "test-server"
 
 Download CraftBukkit. (I used this version for most of my testing: https://dl.bukkit.org/downloads/craftbukkit/view/02631_1.7.9-R0.2/ but I have also verified that it works on all Recommended and Beta builds from 1.4.7 to 1.7.10)
 Place the JAR file in your server folder "test-server\craftbukkit-1.7.9-R0.2.jar".
