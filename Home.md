@@ -2,10 +2,6 @@
 
 Randomly generated islands in an endless ocean for Minecraft.
 
-## Features
-
-TODO
-
 ## Installation
 
 * Download CraftBukkit from: https://dl.bukkit.org/downloads/craftbukkit/
