@@ -111,6 +111,8 @@ Result for abandoned islands:
     [INFO]   Previous Owner: <player>
     [INFO]   Regeneration: <n> days
 
+## Grief Protection
+
 Protection is handled by [WorldGuard](http://dev.bukkit.org/server-mods/worldguard/).
 
 ## Where
