@@ -15,6 +15,10 @@ TODO
 * Run the server once to allow IslandCraft to extract it's configuration files
 * Stop the server again
 * Follow the steps in the Configuration section below to configure IslandCraft to your liking
+* Start the server again and create your world using Multiverse or Multiworld
+* For Multiverse use /mv create world_islandcraft NORMAL
+* For Multiworld use /mw create world_islandcraft
+* Notice that you want to tell it to use the vanilla generator. IslandCraft will automatically hack itself in as the generator when the world is created. This is because IslandCraft only modifies the Biome distribution but otherwise uses the vanilla generator.
 
 ## Configuration
 
@@ -41,9 +45,9 @@ If you're a plugin developer, you can make your own distributions. Stay tuned fo
 
 If you're a plugin developer, you can make your own generators. Stay tuned for the documentation for the API.
 
-`ocean-biome`: The biome to use between islands. Doesn't actually have to be an ocean biome, you could use DESERT for example. Available biome names can be seen here: https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Api/src/main/java/com/github/hoqhuuep/islandcraft/api/ICBiome.java
+`ocean-biome`: The biome to use between islands. Doesn't actually have to be an ocean biome, you could use DESERT for example. If you're using an earlier version of Minecraft than 1.7 you will want to change this to `OCEAN` as `DEEP_OCEAN` does not exist. Available biome names can be seen here: https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Api/src/main/java/com/github/hoqhuuep/islandcraft/api/ICBiome.java
 
-`parameters`: This section contains parameters which are passed to the island generator. When a new island is created one of the parameters in this section is randomly chosen based on the world seed. For now the parameters specify only which biomes should be used to generate the island. If you don't know what to put for any value just use `~`, this will tell the generator to use a default value, for example if you use `~` for `hills` it will just use the `normal` value instead. The default parameters specify only islands with related biomes, but you can mix them up any way you like. The names of the sections (e.g. `birch-forest) are not important, they just need to be unique, you can add as many sections as you like.
+`parameters`: This section contains parameters which are passed to the island generator. When a new island is created one of the parameters in this section is randomly chosen based on the world seed. For now the parameters specify only which biomes should be used to generate the island. If you don't know what to put for any value just use `~`, this will tell the generator to use a default value, for example if you use `~` for `hills` it will just use the `normal` value instead. The default parameters specify only islands with related biomes, but you can mix them up any way you like. The names of the sections (e.g. `birch-forest) are not important, they just need to be unique, you can add as many sections as you like. If you are using an earlier version of Minecraft than 1.7 you will want to remove biomes which did not exist then.
 
 ## Commands
 
