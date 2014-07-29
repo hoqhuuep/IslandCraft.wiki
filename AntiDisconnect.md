@@ -1,1 +1,0 @@
-Need to ensure players cannot log out to escape death in combat, or when falling into lava. Could possibly use [Anti-Relog](http://dev.bukkit.org/server-mods/anti-relog/).
