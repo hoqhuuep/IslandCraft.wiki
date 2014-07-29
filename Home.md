@@ -16,8 +16,8 @@ TODO
 * Stop the server again
 * Follow the steps in the Configuration section below to configure IslandCraft to your liking
 * Start the server again and create your world using Multiverse or Multiworld
-* For Multiverse use /mv create world_islandcraft NORMAL
-* For Multiworld use /mw create world_islandcraft
+* For Multiverse use: `/mv create world_islandcraft NORMAL`
+* For Multiworld use: `/mw create world_islandcraft`
 * Notice that you want to tell it to use the vanilla generator. IslandCraft will automatically hack itself in as the generator when the world is created. This is because IslandCraft only modifies the Biome distribution but otherwise uses the vanilla generator.
 
 ## Configuration
