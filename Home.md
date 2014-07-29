@@ -10,7 +10,7 @@ Randomly generated islands in an endless ocean for Minecraft.
 * NOTE: IslandCraft is currently compatible with all versions from 1.4.7 to 1.7.10
 * Follow these instructions to set up your server: http://wiki.bukkit.org/Setting_up_a_server
 * Place the IslandCraft JAR file in your plugins folder
-* Place either [Multiverse](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) or [Multiworld](http://dev.bukkit.org/bukkit-plugins/multiworld-v-2-0/) in your plugins folder
+* Place either [Multiverse](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) or [Multiworld](http://dev.bukkit.org/bukkit-plugins/multiworld-v-2-0/) in your plugins folder (or you can replace "world_islandcraft" with "world" in the config file when you get to that step below to make IslandCraft replace the default world).
 * Run the server once to allow IslandCraft to extract it's configuration files
 * While you're there give yourself OP with `op <yourname>` in the console
 * Stop the server again
