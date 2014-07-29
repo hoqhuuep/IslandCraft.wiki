@@ -20,7 +20,7 @@ Please provide your feedback on the BukkitDev Forum here: ...Link coming soon...
 
 Create a folder for your server. For example "test-server"
 
-## CraftBukkit
+### CraftBukkit
 
 Download CraftBukkit. (I used this version for most of my testing: https://dl.bukkit.org/downloads/craftbukkit/view/02631_1.7.9-R0.2/ but I have also verified that it works on all Recommended and Beta builds from 1.4.7 to 1.7.10)
 Place the JAR file in your server folder "test-server\craftbukkit-1.7.9-R0.2.jar".
@@ -32,16 +32,16 @@ Create a file "test-server\run.bat" and use a text editor to write the following
 
 Run "test-server\run.bat" to let CraftBukkit create all it's files and folders. When it is done initializing, type "stop" into the server console to shut it down again.
 
-## Multiverse or Multiworld
+### Multiverse or Multiworld
 
 ...Instructions coming soon...
 
-## IslandCraft
+### IslandCraft
 
 Download IslandCraft. (http://dev.bukkit.org/bukkit-plugins/islandcraft/files/) Place the JAR file in your plugins folder as "test-server\plugins\IslandCraft-Core-1.0.0-beta.jar".
 
 Delete the folder "test-server\world" and the file "test-server\plugins\IslandCraft-Core\IslandCraft-Core.db". Run "test-server\run.bat". Your test server is now running IslandCraft! :D
 
-## Other
+# Other
 
 Finally, thanks a heap for your support and feedback! I'm glad that other people are as excited to play IslandCraft as I am :)
