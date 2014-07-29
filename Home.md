@@ -38,6 +38,7 @@ If you're a plugin developer, you can make your own distributions. Stay tuned fo
 
 `generator`: The generator to use for generating the random islands. Currently there is only 1 option:
 * `com.github.hoqhuuep.islandcraft.core.IslandGeneratorAlpha`
+
 If you're a plugin developer, you can make your own generators. Stay tuned for the documentation for the API.
 
 `ocean-biome`: The biome to use between islands. Doesn't actually have to be an ocean biome, you could use DESERT for example. Available biome names can be seen here: https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Api/src/main/java/com/github/hoqhuuep/islandcraft/api/ICBiome.java
