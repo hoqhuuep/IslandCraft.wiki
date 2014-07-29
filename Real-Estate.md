@@ -1,3 +1,5 @@
+**_NOTE: RealEstate features are not included in the current version of IslandCraft. They will appear in the future as a separate compatible plugin._**
+
 ## IslandCraft-RealEstate
 An available island can be purchased while standing on it:
 
