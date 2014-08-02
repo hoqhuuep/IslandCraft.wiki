@@ -8,9 +8,9 @@ Please provide your feedback on the BukkitDev Forum here: ...Link coming soon...
 
 * Support for Minecraft versions from 1.4.7 to 1.7.10 with a single JAR!
 * Threw out everything except terrain generation: https://github.com/hoqhuuep/IslandCraft/wiki#what-happened-to-the-other-features
-* Island distribution and generator now customizable by plugin developers
-* API for plugin developers to integrate with IslandCraft
 * Backward compatibility now guaranteed for future versions so this will be the last time you need to reset your world (unless Mojang releases yet another incredible game changer).
+* API for plugin developers to integrate with IslandCraft
+* Island distribution and island generators now customizable by plugin developers
 
 # Open Issues
 
@@ -19,8 +19,6 @@ Please provide your feedback on the BukkitDev Forum here: ...Link coming soon...
 # Installation Procedure
 
 Follow the instructions here: https://github.com/hoqhuuep/IslandCraft/wiki#installation
-
-And here: https://github.com/hoqhuuep/IslandCraft/wiki#configuration
 
 # Other
 
