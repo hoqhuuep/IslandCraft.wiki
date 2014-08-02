@@ -39,10 +39,10 @@ Changes the biome distribution of the world to create an ocean with islands.
 
 ### Island distribution
 
-`island-distribution`: Specifies how islands are distributed in the world. There are currently 2 options:
-* `com.github.hoqhuuep.islandcraft.core.HexagonalIslandDistribution <island-size> <ocean-size>`
-* `com.github.hoqhuuep.islandcraft.core.SquareIslandDistribution <island-size> <ocean-size>`
-* `com.github.hoqhuuep.islandcraft.core.EmptyIslandDistribution`
+`island-distribution`: Specifies how islands are distributed in the world. There are currently 3 options:
+* `com.github.hoqhuuep.islandcraft.core.HexagonalIslandDistribution <island-size> <ocean-size>` (islands arranged in a pattern such that each has 6 neighbors)
+* `com.github.hoqhuuep.islandcraft.core.SquareIslandDistribution <island-size> <ocean-size>` (islands arranged in square rows and columns)
+* `com.github.hoqhuuep.islandcraft.core.EmptyIslandDistribution` (no islands at all, you could use this to create a world with only one biome)
 
 If you're a plugin developer, you can make your own distributions. Stay tuned for the documentation for the API.
 
@@ -53,8 +53,8 @@ If you're a plugin developer, you can make your own distributions. Stay tuned fo
 ### Island generators
 
 `island-generators`: List of generators to use for generating the new islands. Currently there are 2 options:
-* `com.github.hoqhuuep.islandcraft.core.ConstantIslandGenerator <biome>`
-* `com.github.hoqhuuep.islandcraft.core.IslandGeneratorAlpha <normal> <mountains> <hills> <hills-mountains> <forest> <forest-mountains> <outer-coast> <inner-coast> <river>`
+* `com.github.hoqhuuep.islandcraft.core.ConstantIslandGenerator <biome>` (big rectangle of single biome)
+* `com.github.hoqhuuep.islandcraft.core.IslandGeneratorAlpha <normal> <mountains> <hills> <hills-mountains> <forest> <forest-mountains> <outer-coast> <inner-coast> <river>` (as seen in screenshots, rivers not yet implemented)
 
 When a new island is created one of the generators in this section is randomly chosen based on the world seed. For now the parameters specify which biomes should be used to generate the island. If you don't know what to put for any value just use `~`, this will tell the generator to use a default value, for example if you use `~` for `hills` it will just use the `normal` value instead. The default config.yml specifies only islands with related biomes, but you can mix them up any way you like. If you are using an earlier version of Minecraft than 1.7 you will want to remove biomes which did not exist then.
 
