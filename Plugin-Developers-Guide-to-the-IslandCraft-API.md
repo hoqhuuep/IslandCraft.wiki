@@ -1,6 +1,6 @@
-## Overview
-
 > **DISCLAIMER**: Consider the API features of IslandCraft to be in Beta. They have not been thoroughly tested and are subject to change in the future. I would love to hear any feedback you have if you try to use this!
+
+## Overview
 
 This page contains information useful to plugin developers who wish to create a plugin which integrates with IslandCraft.
 
