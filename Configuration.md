@@ -1,3 +1,5 @@
+## Overview
+
 > **IMPORTANT**: After changing "ocean" or "island-distribution" you must reset your IslandCraft world. So make sure you get these right before spending much time playing on the world. To reset the IslandCraft world, you need to delete the file "server/plugins/IslandCraft/IslandCraft.db" and the folder "server/world_islandcraft". And then recreate the world using Multiverse or Multiworld. You can safely add/remove/modify the "island-generators" without needing to reset your world. Islands which have already been generated or partially generated will continue to use whatever settings you had when they were created. Islands in newly explored chunks will adopt the new settings.
 
 The latest version of config.yml can be found [here](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/resources/config.yml).
@@ -13,7 +15,7 @@ The latest version of config.yml can be found [here](https://github.com/hoqhuuep
 <dd>Name of the world to enable IslandCraft on. You can change this to `world` if you want IslandCraft to replace the default world.</dd>
 </dl>
 
-### Configuring the Ocean
+## Configuring the Ocean
 
 <dl>
 <dt>ocean</dt>
@@ -33,7 +35,7 @@ Available biome names can be seen [here](https://github.com/hoqhuuep/IslandCraft
 
 If you're a plugin developer, you can [make your own ocean biome distributions](https://github.com/hoqhuuep/IslandCraft/wiki/Plugin-Developers-Guide-to-the-IslandCraft-API#implementing-a-custom-ocean-biome-distribution).
 
-### Configuring the Island Distribution
+## Configuring the Island Distribution
 
 <dl>
 <dt>island-distribution</dt>
@@ -56,7 +58,7 @@ If you're a plugin developer, you can [make your own ocean biome distributions](
 
 If you're a plugin developer, you can [make your own island distributions](https://github.com/hoqhuuep/IslandCraft/wiki/Plugin-Developers-Guide-to-the-IslandCraft-API#implementing-a-custom-island-distribution).
 
-### Configuring the Island Generators
+## Configuring the Island Generators
 
 <dl>
 <dt>island-generators</dt>
