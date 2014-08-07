@@ -1,3 +1,5 @@
+> **IMPORTANT**: As IslandCraft heavily modifies the terrain generation, it can destroy your worlds if you're not careful with the configuration. **BACK UP EVERYTHING BEFORE INSTALLING**. You have been warned.
+
 ## CraftBukkit
 * Download CraftBukkit from [here](https://dl.bukkit.org/downloads/craftbukkit/)
 * IslandCraft is currently compatible with all versions from 1.4.7 to 1.7.10
