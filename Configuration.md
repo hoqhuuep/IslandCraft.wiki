@@ -20,6 +20,19 @@ The latest version of config.yml can be found [here](https://github.com/hoqhuuep
 <dd>Name of the world to enable IslandCraft on. You can change this to `world` if you want IslandCraft to replace the default world.</dd>
 </dl>
 
+## Configuring the Database
+
+Same available options as database settings in [bukkit.yml](http://wiki.bukkit.org/Bukkit.yml#database).
+
+```yaml
+database:
+  driver: org.sqlite.JDBC
+  url: jdbc:sqlite:{DIR}{NAME}.db
+  username: bukkit
+  password: walrus
+  isolation: SERIALIZABLE
+```
+
 ## Configuring the Ocean
 
 <dl>
