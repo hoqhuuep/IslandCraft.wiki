@@ -2,7 +2,7 @@ Cutting the fat!
 
 **Expect _fewer_ bugs, crashes, corruption, etcetera. Backwards compatibility from future versions with this version is _NOW_ GUARANTEED. If there are no serious bugs reported in the first couple weeks you can assume this build is suitable for serious servers.**
 
-Please provide your feedback on the BukkitDev Forum here: ...Link coming soon...
+Please provide your feedback on the BukkitDev Forum here: http://dev.bukkit.org/bukkit-plugins/islandcraft/forum/releases/69516-1-0-0-beta/
 
 # Notable Changes
 
