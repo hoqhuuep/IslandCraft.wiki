@@ -2,11 +2,16 @@ _**IMPORTANT: After changing "ocean" or "island-distribution" you must reset you
 
 The latest version of config.yml can be found [here](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/resources/config.yml).
 
-**`config-version`** Specifies which version of the config format is being used. Do not change this value.
+<dl>
+<dt>config-version</dt>
+<dd>Specifies which version of the config format is being used. Do not change this value.</dd>
 
-**`worlds`** You can add extra sections to this if you want to enable IslandCraft on multiple worlds.
+<dt>worlds</dt>
+<dd>You can add extra sections to this if you want to enable IslandCraft on multiple worlds.</dd>
 
-**`world_islandcraft`**: Name of the world to enable IslandCraft on. You can change this to `world` if you want IslandCraft to replace the default world.
+<dt>world_islandcraft</dt>
+<dd>Name of the world to enable IslandCraft on. You can change this to `world` if you want IslandCraft to replace the default world.</dd>
+</dl>
 
 ### Configuring the Ocean
 
