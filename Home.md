@@ -20,7 +20,7 @@ Read the [configuration page](https://github.com/hoqhuuep/IslandCraft/wiki/Confi
 
 ## Commands
 
-IslandCraft currently has no commands. However, some older releases did. See the links in the Releases section above.
+IslandCraft currently has no commands. However, some older releases did. See the links in the [Releases](https://github.com/hoqhuuep/IslandCraft/wiki#releases) section above.
 
 ## Plugin Developers Guide to the IslandCraft API
 
