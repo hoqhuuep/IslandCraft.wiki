@@ -8,6 +8,9 @@ The latest version of config.yml can be found [here](https://github.com/hoqhuuep
 <dt>config-version</dt>
 <dd>Specifies which version of the config format is being used. Do not change this value.</dd>
 
+<dt>verbose-logging</dt>
+<dd>If `false` only errors and warnings will be logged.</dd>
+
 <dt>worlds</dt>
 <dd>You can add extra sections to this if you want to enable IslandCraft on multiple worlds.</dd>
 
