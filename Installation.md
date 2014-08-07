@@ -6,7 +6,6 @@
 ## Plugins
 * Place the IslandCraft JAR file in your plugins folder
 * Place either [Multiverse](http://dev.bukkit.org/bukkit-plugins/multiverse-core/) or [Multiworld](http://dev.bukkit.org/bukkit-plugins/multiworld-v-2-0/) in your plugins folder (or you can replace `world_islandcraft` with `world` in config.yml when you get to that step below to make IslandCraft replace the default world).
-
 * Run the server once to allow IslandCraft to extract it's configuration files
 * While it's running, give yourself OP with `op <yourname>` in the console
 * Stop the server again
