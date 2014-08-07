@@ -81,7 +81,7 @@ You do not need to get a reference to the API to implement your own custom islan
 
 For some examples of IslandGenerator implementations you can refer to:
 * [EmptyIslandGenerator](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/java/com/github/hoqhuuep/islandcraft/core/EmptyIslandGenerator.java) - Atlantis?
-* [ConstantIslandGenerator](hhttps://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/java/com/github/hoqhuuep/islandcraft/core/ConstantIslandGenerator.java) - Big rectangle of a single biome.
+* [ConstantIslandGenerator](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/java/com/github/hoqhuuep/islandcraft/core/ConstantIslandGenerator.java) - Big rectangle of a single biome.
 * [IslandGeneratorAlpha](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/java/com/github/hoqhuuep/islandcraft/core/IslandGeneratorAlpha.java) - The original IslandCraft islands, made with Poisson-Voronoi tessalation and Simplex noise ;)
 
 These are provided by IslandCraft.
