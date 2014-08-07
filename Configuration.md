@@ -8,7 +8,7 @@ The latest version of config.yml can be found [here](https://github.com/hoqhuuep
 
 **`world_islandcraft`**: Name of the world to enable IslandCraft on. You can change this to `world` if you want IslandCraft to replace the default world.
 
-### Ocean
+### Configuring the Ocean
 
 **`ocean`** Specifies how the ocean should be generated. There is currently only 1 option:
 * `com.github.hoqhuuep.islandcraft.core.ConstantBiomeDistribution <biome>`
@@ -17,7 +17,7 @@ The latest version of config.yml can be found [here](https://github.com/hoqhuuep
 
 If you're a plugin developer, you can [make your own ocean biome distributions](https://github.com/hoqhuuep/IslandCraft/wiki/Plugin-Developers-Guide-to-the-IslandCraft-API#implementing-a-custom-ocean-biome-distribution).
 
-### Island distribution
+### Configuring the Island Distribution
 
 **`island-distribution`** Specifies how islands are distributed in the world. There are currently 3 options:
 * `com.github.hoqhuuep.islandcraft.core.HexagonalIslandDistribution <island-size> <ocean-size>` Islands arranged in a pattern such that each has 6 neighbors
@@ -30,7 +30,7 @@ If you're a plugin developer, you can [make your own island distributions](https
 
 **`<ocean-size>`** The width of the section of ocean between islands. **Must be a positive multiple of 32**. Note that each island contains some ocean within its region so the actual ocean will be slightly larger, this is just a lower bound.
 
-### Island generators
+### Configuring the Island Generators
 
 **`island-generators`** List of generators to use for generating the new islands. Currently there are 3 options:
 * `com.github.hoqhuuep.islandcraft.core.EmptyIslandGenerator` Just ocean where an island should be
