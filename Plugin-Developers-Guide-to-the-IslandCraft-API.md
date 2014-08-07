@@ -1,5 +1,7 @@
 ## Overview
 
+_**DISCLAIMER: Consider the API features of IslandCraft to be in Beta. They have not been thoroughly tested and are subject to change in the future. I would love to hear any feedback you have if you try to use this!**_
+
 This page contains information useful to plugin developers who wish to create a plugin which integrates with IslandCraft.
 
 You can query IslandCraft to find information about the islands which could be useful for a real-estate plugin (an official real-estate plugin will be released, but there's nothing stopping you making your own as well). There are also a number ways you can extend or modify the behavior of IslandCraft's biome generation.
