@@ -16,7 +16,7 @@ Read the [installation page](https://github.com/hoqhuuep/IslandCraft/wiki/Instal
 
 ## Configuration
 
-Read the [installation page](https://github.com/hoqhuuep/IslandCraft/wiki/Installation).
+Read the [configuration page](https://github.com/hoqhuuep/IslandCraft/wiki/Configuration).
 
 ## Commands
 
