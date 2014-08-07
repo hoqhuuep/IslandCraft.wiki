@@ -26,8 +26,10 @@ The latest version of config.yml can be found [here](https://github.com/hoqhuuep
 
 <dl>
 <dt>&lt;biome&gt;</dt>
-<dd>The biome to use. Doesn't actually have to be an ocean biome, you could use `DESERT` for example. If you're using an earlier version of Minecraft than 1.7 you will want to change this to `OCEAN` as `DEEP_OCEAN` does not exist. Available biome names can be seen [here](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Api/src/main/java/com/github/hoqhuuep/islandcraft/api/ICBiome.java)</dd>
+<dd>The biome to use. Doesn't actually have to be an ocean biome, you could use `DESERT` for example. If you're using an earlier version of Minecraft than 1.7 you will want to change this to `OCEAN` as `DEEP_OCEAN` does not exist.</dd>
 </dl>
+
+Available biome names can be seen [here](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Api/src/main/java/com/github/hoqhuuep/islandcraft/api/ICBiome.java)
 
 If you're a plugin developer, you can [make your own ocean biome distributions](https://github.com/hoqhuuep/IslandCraft/wiki/Plugin-Developers-Guide-to-the-IslandCraft-API#implementing-a-custom-ocean-biome-distribution).
 
