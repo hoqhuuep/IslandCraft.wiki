@@ -1,4 +1,4 @@
-**This information is now out-of-date. Please see the new instructions [[here|https://github.com/hoqhuuep/IslandCraft/wiki/Installation]]**
+> **This information is now out-of-date. Please see the new instructions [[here|https://github.com/hoqhuuep/IslandCraft/wiki/Installation]]**
 
 Though not yet tested extensively, IslandCraft does work with [[Multiverse|http://dev.bukkit.org/bukkit-plugins/multiverse-core/]]. This is only needed if you wish to have IslandCraft enabled on a different world to the default.
 
