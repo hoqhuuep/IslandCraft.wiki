@@ -44,6 +44,8 @@ database:
 |---|---|
 | `com.github.hoqhuuep.islandcraft.core.ConstantBiomeDistribution <biome>` | Just a single biome everywhere |
 
+* [Image of ConstantBiomeDistribution](http://dev.bukkit.org/media/images/76/349/Empty.png)
+
 <dl>
 <dt>&lt;biome&gt;</dt>
 <dd>The biome to use. Doesn't actually have to be an ocean biome, you could use `DESERT` for example. If you're using an earlier version of Minecraft than 1.7 you will want to change this to `OCEAN` as `DEEP_OCEAN` does not exist.</dd>
@@ -65,6 +67,10 @@ If you're a plugin developer, you can [make your own ocean biome distributions](
 | `com.github.hoqhuuep.islandcraft.core.HexagonalIslandDistribution <island-size> <ocean-size>` | Islands arranged in a pattern such that each has 6 neighbors |
 | `com.github.hoqhuuep.islandcraft.core.SquareIslandDistribution <island-size> <ocean-size>` | Islands arranged in square rows and columns |
 | `com.github.hoqhuuep.islandcraft.core.EmptyIslandDistribution` | No islands at all, you could use this to create a world with only one biome specified by `ocean` above |
+
+* [Image of HexagonalIslandDistribution](http://dev.bukkit.org/media/images/76/347/Hexagonal.png)
+* [Image of SquareIslandDistribution](http://dev.bukkit.org/media/images/76/348/Square.png)
+* [Image of EmptyIslandDistribution](http://dev.bukkit.org/media/images/76/349/Empty.png)
 
 <dl>
 <dt>&lt;island-size&gt;</dt>
@@ -88,6 +94,10 @@ If you're a plugin developer, you can [make your own island distributions](https
 | `com.github.hoqhuuep.islandcraft.core.EmptyIslandGenerator` | Just ocean where an island should be |
 | `com.github.hoqhuuep.islandcraft.core.ConstantIslandGenerator <biome>` | Big rectangle of single biome |
 | `com.github.hoqhuuep.islandcraft.core.IslandGeneratorAlpha <normal> <mountains> <hills> <hills-mountains> <forest> <forest-mountains> <outer-coast> <inner-coast> <river>` | As seen in screenshots, rivers not yet implemented |
+
+* [Image of EmptyIslandGenerator](http://dev.bukkit.org/media/images/76/349/Empty.png)
+* [Image of ConstantIslandGenerator](http://dev.bukkit.org/media/images/76/350/Constant.png)
+* [Image of IslandGeneratorAlpha](http://dev.bukkit.org/media/images/76/347/Hexagonal.png)
 
 For now the parameters specify which biomes should be used to generate the island. Available biome names can be seen [here](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Api/src/main/java/com/github/hoqhuuep/islandcraft/api/ICBiome.java). If you don't know what to put for any value just use `~`, this will tell the generator to use a default value, for example if you use `~` for `hills` it will just use the `normal` value instead. The default [config.yml](https://github.com/hoqhuuep/IslandCraft/blob/master/IslandCraft-Core/src/main/resources/config.yml) specifies only islands with related biomes, but you can mix them up any way you like. If you are using an earlier version of Minecraft than 1.7 you may want to remove biomes which did not exist then.
 
