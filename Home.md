@@ -2,13 +2,19 @@
 
 Changes the biome distribution of the world to create an ocean with islands.
 
-![Screenshot](http://dev.bukkit.org/thumbman/images/71/258/600x337/2014-03-22_11.30.18.png.-m1.png)
+![Savanna](http://dev.bukkit.org/thumbman/images/71/269/200x112/2014-03-22_10.57.54.png.-m1.png) _
+![Plains](http://dev.bukkit.org/thumbman/images/71/267/200x112/2014-03-22_11.27.12.png.-m1.png) _
+![Mesa](http://dev.bukkit.org/thumbman/images/71/265/200x112/2014-03-22_11.15.40.png.-m1.png)
+
+![Extreme Hills](http://dev.bukkit.org/thumbman/images/71/260/200x112/2014-03-22_11.33.43.png.-m1.png) _
+![Desert](http://dev.bukkit.org/thumbman/images/71/259/200x112/2014-03-22_11.18.50.png.-m1.png) _
+![Cold Taiga](http://dev.bukkit.org/thumbman/images/71/258/200x112/2014-03-22_11.30.18.png.-m1.png)
 
 ## Releases
 
-* [0.0.1-alpha](https://github.com/hoqhuuep/IslandCraft/wiki/Alpha-Build-0.0.1-SNAPSHOT)
-* [0.0.2-alpha](https://github.com/hoqhuuep/IslandCraft/wiki/Alpha-Build-0.0.2-SNAPSHOT)
 * [1.0.0-beta](https://github.com/hoqhuuep/IslandCraft/wiki/Beta-Build-1.0.0)
+* [0.0.2-alpha](https://github.com/hoqhuuep/IslandCraft/wiki/Alpha-Build-0.0.2-SNAPSHOT)
+* [0.0.1-alpha](https://github.com/hoqhuuep/IslandCraft/wiki/Alpha-Build-0.0.1-SNAPSHOT)
 
 ## Installation
 
